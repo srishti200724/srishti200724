@@ -1,268 +1,135 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Saksham%20Mishra&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Data%20Science%20%7C%20Gen%20AI%20%7C%20Cloud%20Analytics&descAlignY=55&descSize=16%22 width="100%"/>
- 
-<div align="center">
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=false&width=600&lines=Turning+Data+into+Business+Impact+%F0%9F%9A%80;4%2B+Years+%7C+ML+%7C+Gen+AI+%7C+Cloud+%E2%98%81%EF%B8%8F;Retail+%7C+BFSI+%7C+E-commerce+%7C+EdTech;Building+Pipelines+that+Actually+Matter+%E2%9A%99%EF%B8%8F%22 alt="Typing SVG" />
-</a>
-</div>
- 
-<br/>
- 
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=saksham-mishra24&color=6AD3F7&style=for-the-badge&label=VISITORS%22 />&nbsp;
-<a href="https://www.linkedin.com/in/analystsaksham"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>&nbsp;
-<a href="https://saksham-mishra24.github.io/Saksham_portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-6AD3F7?style=for-the-badge&logo=vercel&logoColor=white" /></a>&nbsp;
-<a href="https://medium.com"><img src="https://img.shields.io/badge/Medium-Follow-black?style=for-the-badge&logo=medium" /></a>
-</div>
- 
-<br/>
- 
----
- 
-<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif%22/>
- 
-### 👨‍💻 &nbsp;About Me
- 
-yaml
-name     : Saksham Mishra
-role     : Data Science & Analytics Consultant
-exp      : 4+ Years
-location : India 🇮🇳
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0575E6,100:00F260&height=200&section=header&text=Srishti%20Srivastava&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Science%20%7C%20GenAI%20%7C%20Cloud%20Analytics&descAlignY=58&descSize=18" width="100%"/>
 
- 
-- 🔭 &nbsp;Building *end-to-end ML & Data pipelines*
-- 🤖 &nbsp;Deep-diving into *GenAI & LLM applications*
-- ☁️ &nbsp;Working across *Azure · AWS · GCP*
-- 📊 &nbsp;Translating data into *boardroom decisions*
-- 💬 &nbsp;Ask me about *Python, SQL, Power BI, Databricks*
-- ⚡ &nbsp;Fun fact: I automate things before breakfast
- 
-<br clear="right"/>
- 
----
- 
-## 📊 &nbsp;Impact Numbers
- 
-<br/>
- 
 <div align="center">
- 
-<table>
-<tr>
-<td align="center" width="200">
-<img width="50" src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif%22/>
-<br/><b>20%</b>
-<br/><sub>Manual Effort Reduced</sub>
-</td>
-<td align="center" width="200">
-<img width="50" src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif%22/>
-<br/><b>30%</b>
-<br/><sub>SQL Performance Boost</sub>
-</td>
-<td align="center" width="200">
-<img width="50" src="https://user-images.githubusercontent.com/74038190/212281763-e6ecd7ef-c4aa-45b6-a97c-f33f6bb592bd.gif%22/>
-<br/><b>15%</b>
-<br/><sub>Reporting Accuracy Up</sub>
-</td>
-<td align="center" width="200">
-<img width="50" src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif%22/>
-<br/><b>5+</b>
-<br/><sub>Industries Served</sub>
-</td>
-</tr>
-</table>
- 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst+%7C+Data+Engineer+%7C+ML+Engineer;AI+%26+ML+Certified+%40+NSTI+Haldwani;Turning+Data+into+Decisions+%F0%9F%9A%80;Learning+%E2%80%A2+Building+%E2%80%A2+Shipping" alt="Typing SVG" />
 </div>
- 
+
 <br/>
- 
----
- 
-## 🛠️ &nbsp;Tech Stack
- 
+
 <div align="center">
- 
-<br/>
- 
-*🐍 &nbsp;Languages & Libraries*
- 
-<img src="https://skillicons.dev/icons?i=python,r&theme=dark" />&nbsp;&nbsp;
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white%22/>
- 
-<br/><br/>
- 
-*☁️ &nbsp;Cloud Platforms*
- 
-<img src="https://skillicons.dev/icons?i=azure,aws,gcp&theme=dark" />
- 
-<br/>
-<img src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white%22/>
-<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white"…
-<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS_Redshift-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white%22/>
- 
-<br/><br/>
- 
-*📊 &nbsp;BI & Visualization*
- 
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
- 
-<br/><br/>
- 
-*⚙️ &nbsp;Data Engineering*
- 
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img src="https://img.shields.io/badge/ETL_Pipelines-00897B?style=for-the-badge&logo=apacheairflow&logoColor=white%22/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
- 
-<br/><br/>
- 
-*🛠️ &nbsp;Tools & Dev*
- 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
- 
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00C9A7&style=for-the-badge&label=PROFILE+VIEWS"/>
 </div>
- 
-<br/>
- 
+
 ---
- 
-## 🚀 &nbsp;Featured Projects
- 
-<br/>
- 
+
+## 👩‍💻 About Me
+
+```yaml
+name      : Srishti Srivastava
+status    : Fresher | Internship experience | Open to work
+education : AI & Machine Learning – NSTI Haldwani (2026)
+location  : India 🇮🇳
+targeting : Data Analyst · Business Analyst · Data Engineer · Cloud Engineer · ML Engineer
+```
+
+- 📊 Analysing data with **Advanced Excel, SQL and Python**
+- 🤖 Building **ML, Deep Learning and NLP** models
+- ✨ Exploring **Generative AI** and LLM-powered apps
+- 🌐 Deploying apps with **Streamlit and Docker**
+- ☁️ Learning cloud analytics and data pipelines
+- 🌱 Currently building a project portfolio in public
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,docker&theme=dark" /><br/><br/>
+
+<img src="https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-0575E6?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-00C9A7?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white"/>
+
+<br/><br/>
+
+**AI-Assisted Dev Tools:** Cursor · Codex · Antigravity
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+> 🚧 Portfolio in progress, with new repositories shipping regularly.
+
 <table width="100%">
 <tr>
-<td width="50%">
-<h4>📈 Revenue Analytics Platform</h4>
-<p><code>Python</code> <code>Azure ADF</code> <code>Power BI</code></p>
-Scalable ETL ingestion pipeline + interactive revenue dashboards that exposed leakage patterns for leadership decisions.
-<br/><br/>
-<img src="https://img.shields.io/badge/Impact-Faster%20Decisions-6AD3F7?style=flat-square"/>
+<td width="50%" valign="top">
+<h4>🏦 Credit Risk & Loan Default Predictor</h4>
+<p><code>Python</code> <code>Scikit-learn</code> <code>SQL</code> <code>Streamlit</code></p>
+FinTech: ML classification model that predicts loan default risk, with an interactive scoring app.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
 </td>
-<td width="50%">
-<h4>⚙️ Pipeline Automation System</h4>
-<p><code>Python</code> <code>SQL</code> <code>SAP</code> <code>SFTP</code></p>
-Automated multi-source data extraction (CSV, TXT, SAP) eliminating repetitive manual workflows end-to-end.
-<br/><br/>
-<img src="https://img.shields.io/badge/Impact-20%25%20Effort%20Saved-00C853?style=flat-square"/>
+<td width="50%" valign="top">
+<h4>🛒 E-commerce Sales & Customer Segmentation</h4>
+<p><code>Advanced Excel</code> <code>SQL</code> <code>Python</code></p>
+E-commerce: RFM analysis, cohort trends and KPI dashboard to find high-value customer groups.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
 </td>
 </tr>
 <tr>
-<td width="50%">
-<h4>🔍 SLA Performance Analytics</h4>
-<p><code>SQL</code> <code>Python</code> <code>Power BI</code></p>
-Deep-dive into AHT, SLA adherence & ops KPIs. Real-time dashboards that flagged risk before it became an incident.
-<br/><br/>
-<img src="https://img.shields.io/badge/Impact-Proactive%20Risk%20Mitigation-FF6D00?style=flat-square"/>
+<td width="50%" valign="top">
+<h4>🩺 Healthcare Chatbot using GenAI (RAG)</h4>
+<p><code>Python</code> <code>GenAI</code> <code>NLP</code> <code>Streamlit</code></p>
+HealthTech: retrieval-augmented assistant that answers general wellness questions from a document knowledge base.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
 </td>
-<td width="50%">
-<h4>🧮 SQL & Reporting Optimizer</h4>
-<p><code>Advanced SQL</code> <code>DAX</code> <code>Power BI</code></p>
-Rewrote complex queries and tightened DAX logic across reporting pipelines for speed and accuracy.
-<br/><br/>
-<img src="https://img.shields.io/badge/Impact-30%25%20Faster%20%7C%2015%25%20Accurate-AA00FF?style=flat-square%22/>
+<td width="50%" valign="top">
+<h4>💬 Customer Review Sentiment Analyzer</h4>
+<p><code>Python</code> <code>NLP</code> <code>Deep Learning</code> <code>Docker</code></p>
+EdTech/Retail: NLP model classifying review sentiment, packaged as a Dockerised app.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>⚡ Energy Demand Forecasting</h4>
+<p><code>Python</code> <code>Deep Learning</code> <code>SQL</code> <code>Streamlit</code></p>
+Clean energy: time-series forecasting (LSTM vs. classical baseline) on public consumption data.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
+</td>
+<td width="50%" valign="top">
+<h4>🔄 Automated Data Pipeline & Analytics App</h4>
+<p><code>Python</code> <code>SQL</code> <code>Docker</code> <code>GitHub</code></p>
+Data engineering: ingest CSV/API data, clean, load into a SQL database, and serve insights through a containerised app.
+<br/><br/><img src="https://img.shields.io/badge/Status-In%20Progress-F7B500?style=flat-square"/>
 </td>
 </tr>
 </table>
- 
-<br/>
- 
+
 ---
- 
-## 📈 &nbsp;GitHub Stats
- 
-<br/>
- 
+
+## 🏅 Certification
+
 <div align="center">
- 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=saksham-mishra24&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6AD3F7&icon_color=6AD3F7&text_color=a9b1d6&count_private=true%22/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=saksham-mishra24&theme=tokyonight&hide_border=true&background=1a1b27&stroke=6AD3F7&ring=6AD3F7&fire=FF6D00&currStreakLabel=6AD3F7&sideLabels=a9b1d6&dates=a9b1d6&currStreakNum=ffffff%22/>
- 
-<br/><br/>
- 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saksham-mishra24&layout=donut&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=6AD3F7&text_color=a9b1d6%22/>
- 
-<br/><br/>
- 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saksham-mishra24&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=6AD3F7&line=6AD3F7&point=ffffff&area=true&area_color=6AD3F7%22 width="95%"/>
- 
+<img src="https://img.shields.io/badge/NSTI%20Haldwani-Artificial%20Intelligence%20%26%20Machine%20Learning%20(2026)-0575E6?style=for-the-badge"/>
 </div>
- 
-<br/>
- 
+
 ---
- 
-## 🐍 &nbsp;Contribution Snake
- 
-<br/>
- 
+
+## 📈 GitHub Stats
+
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saksham-mishra24/saksham-mishra24/output/github-contribution-grid-snake-dark.svg%22>
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/saksham-mishra24/saksham-mishra24/output/github-contribution-grid-snake.svg%22>
-<img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/saksham-mishra24/saksham-mishra24/output/github-contribution-grid-snake-dark.svg%22>
-</picture>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00C9A7&icon_color=0575E6&text_color=c9d1d9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00C9A7&text_color=c9d1d9"/>
 </div>
- 
-<br/>
- 
+
 ---
- 
-## 🏅 &nbsp;Certifications
- 
-<br/>
- 
+
+## 🤝 Let's Connect
+
 <div align="center">
- 
-<img src="https://img.shields.io/badge/Google-Advanced%20Data%20Analytics-4285F4?style=for-the-badge&logo=google&logoColor=white%22/>
-<img src="https://img.shields.io/badge/Google-Business%20Intelligence-EA4335?style=for-the-badge&logo=google&logoColor=white%22/>
- 
+Open to <b>Data Analyst · Business Analyst · Data Engineer · Cloud Engineer · ML Engineer</b> roles.
 <br/><br/>
- 
-<img src="https://img.shields.io/badge/Azure-ADF%20%26%20Databricks-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white%22/>
-<img src="https://img.shields.io/badge/HackerRank-SQL%20Advanced-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white%22/>
-<img src="https://img.shields.io/badge/OpenAI-ChatGPT%20for%20Analytics-412991?style=for-the-badge&logo=openai&logoColor=white%22/>
- 
+<b>⭐ Learning in public, one commit at a time ☕</b>
 </div>
- 
-<br/>
- 
----
- 
-## 🤝 &nbsp;Let's Connect
- 
-<br/>
- 
-<div align="center">
- 
-<a href="https://www.linkedin.com/in/analystsaksham">
-<img src="https://img.shields.io/badge/LinkedIn-Saksham%20Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white%22/>
-</a>&nbsp;&nbsp;
-<a href="https://github.com/saksham-mishra24">
-<img src="https://img.shields.io/badge/GitHub-saksham--mishra24-181717?style=for-the-badge&logo=github&logoColor=white%22/>
-</a>&nbsp;&nbsp;
-<a href="https://saksham-mishra24.github.io/Saksham_portfolio">
-<img src="https://img.shields.io/badge/Portfolio-Live%20Site-6AD3F7?style=for-the-badge&logo=vercel&logoColor=white%22/>
-</a>&nbsp;&nbsp;
-<a href="https://medium.com">
-<img src="https://img.shields.io/badge/Medium-Articles-000000?style=for-the-badge&logo=medium&logoColor=white%22/>
-</a>
- 
-</div>
- 
-<br/>
- 
----
- 
-<div align="center">
- 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%"/>
- 
-<br/><br/>
- 
-<b>⭐ Star some repos if you find them useful — it fuels late-night commits …
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0575E6,100:00F260&height=110&section=footer" width="100%"/>
